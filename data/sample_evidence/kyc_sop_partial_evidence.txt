@@ -1,0 +1,4 @@
+Updated Digital KYC SOP v4
+
+This SOP adds liveness verification for high-risk customers and has been approved by Operations Compliance.
+The implementation screenshot from KYC Engine is pending and will be submitted separately.

@@ -1,0 +1,5 @@
+SEBI Cyber Resilience Framework Update
+
+Market infrastructure institutions and intermediaries shall report cyber incidents within 6 hours.
+Existing cyber crisis procedures must be board approved and tested through semi-annual red team drills.
+Effective date 2026-07-15.

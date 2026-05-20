@@ -1,0 +1,6 @@
+RBI Digital KYC Amendment 2026
+
+Regulated entities shall ensure that all digital lending disclosures are provided to borrowers before execution of the loan agreement.
+Digital KYC workflows shall include liveness verification for high-risk customers.
+Customer due diligence records shall be retained for 10 years and must be retrievable for audit.
+Effective date 2026-06-30.

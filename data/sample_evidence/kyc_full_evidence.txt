@@ -1,0 +1,4 @@
+Updated Digital KYC SOP v4
+
+This pack includes the SOP procedure, system screenshot from KYC Engine, and approval sign-off log.
+The liveness workflow has been deployed and audit logging is enabled.
